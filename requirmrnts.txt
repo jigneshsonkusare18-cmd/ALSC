@@ -1,0 +1,46 @@
+
+ALSC-2 PROJECT REQUIREMENTS
+===========================
+
+1. Programming Language:
+   C++
+
+2. Required C++ Standard:
+   C++17
+
+3. Required Compiler:
+   GCC (g++) or MinGW-w64
+   Clang is also supported.
+
+4. Minimum Compiler Version:
+   GCC 7 or newer recommended.
+
+5. External Libraries:
+   None required.
+   Uses standard C++ libraries.
+
+6. Operating Systems:
+   Windows
+   Linux
+   macOS
+
+7. Compilation Command (Windows):
+   g++ -O2 -std=c++17 -Wall -Wextra -o ALSC.exe ALSC.cpp
+
+8. Compilation Command (Linux/macOS):
+   g++ -O2 -std=c++17 -Wall -Wextra -o ALSC ALSC.cpp
+
+9. Run (Windows):
+   .\ALSC.exe
+
+10. Run (Linux/macOS):
+    ./ALSC
+
+11. Run Self-Test:
+    ./ALSC selftest
+
+12. Run Sample:
+    ./ALSC sample
+
+13. Run Cryptanalysis:
+    Open the application and select menu option 5.
